@@ -1,0 +1,1 @@
+Hôm nay sẽ note về Corki lol
